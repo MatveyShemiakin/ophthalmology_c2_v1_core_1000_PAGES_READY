@@ -1,0 +1,10 @@
+{
+  "latest_version": "1.0.0-core-1000",
+  "pack_id": "ophthalmology_c2_pack_v2",
+  "version": "1.0.0-core-1000-compatible",
+  "count": 1000,
+  "created": "2026-05-02",
+  "content_file": "data/ophthalmology_c2_pack_v2.json",
+  "pack_url": "data/ophthalmology_c2_pack_v2.json",
+  "notes": "Compatible 1000-card core pack for Ophthalmology C2 Reading Trainer. Use GitHub Pages URL ending in /data/ophthalmology_c2_pack_v2.json."
+}

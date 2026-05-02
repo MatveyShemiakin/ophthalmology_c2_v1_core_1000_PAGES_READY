@@ -1,0 +1,7 @@
+{
+  "pack": "ophthalmology_c2_v1_core_1000_pages_ready",
+  "count": 1000,
+  "required_fields": ["id", "english", "russian"],
+  "compatible_aliases": ["phrase", "translation", "front_en", "back_ru_native"],
+  "status": "PASS"
+}
